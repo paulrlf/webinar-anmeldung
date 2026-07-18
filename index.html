@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+
+  <!-- Google Analytics 4 (gleiche Property wie training.dominique-dreher.de) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-JY6YJZQ9SH"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-JY6YJZQ9SH');
+  </script>
+
+  <title>Live-Training mit Dominique Dreher · Jetzt kostenfrei anmelden</title>
+  <meta name="description" content="Der wahre Grund, warum du emotional abhängig bist – und warum es nicht um ihn geht. Live-Training mit Dominique Dreher. Kostenfrei anmelden." />
+  <meta name="theme-color" content="#f1ebe0" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="de_DE" />
+  <meta property="og:title" content="Der wahre Grund, warum du emotional abhängig bist – und warum es nicht um ihn geht." />
+  <meta property="og:description" content="Live-Training für Frauen, die alles managen, außer sich selbst. Live mit Dominique Dreher · kostenfrei." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,400;0,500;0,600;0,700;0,800;1,500&display=swap" />
+
+  <style>
+    :root {
+      --cream:      #f1ebe0;
+      --cream-soft: #faf6ee;
+      --ink:        #14110d;
+      --ink-soft:   #2b2620;
+      --ink-mute:   #6b645a;
+      --red:        #b3322c;
+      --rule:       rgba(20, 17, 13, 0.14);
+      --sans: "Mulish", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      font-family: var(--sans);
+      font-size: 17px;
+      line-height: 1.55;
+      color: var(--ink);
+      background: var(--cream);
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+    img, svg { display: block; max-width: 100%; }
+    a { color: inherit; }
+    ul { list-style: none; padding: 0; margin: 0; }
+
+    .wrap {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 40px 20px 56px;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    @media (min-width: 720px) {
+      .wrap { padding-top: 64px; }
+    }
+
+    /* Logo */
+    .logo-mark {
+      display: inline-flex; align-items: center; justify-content: center;
+      width: 42px; height: 42px;
+      border: 1.5px solid var(--ink);
+      font-weight: 800; font-size: 14px; letter-spacing: 0.06em;
+      margin-bottom: 36px;
+    }
+
+    /* Badge */
+    .badge {
+      display: inline-flex; align-items: center; gap: 9px;
+      font-size: 11px; font-weight: 700;
+      letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--red);
+      margin: 0 0 20px;
+    }
+    .badge-dot {
+      width: 7px; height: 7px; border-radius: 50%;
+      background: var(--red); flex: none;
+      animation: pulse 2s ease-in-out infinite;
+    }
+    @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:.4} }
+    .badge-tag {
+      color: var(--ink-mute); font-weight: 600;
+      border-left: 1px solid var(--rule); padding-left: 10px;
+    }
+
+    /* Headline */
+    h1 {
+      font-weight: 500;
+      font-size: clamp(1.9rem, 6.4vw, 2.9rem);
+      line-height: 1.1;
+      letter-spacing: -0.01em;
+      margin: 0 0 16px;
+    }
+    h1 em {
+      font-style: italic;
+      font-weight: 500;
+      color: var(--red);
+    }
+    .sub {
+      font-size: clamp(1.02rem, 2.2vw, 1.15rem);
+      color: var(--ink-soft);
+      margin: 0 0 36px;
+    }
+    .sub strong { font-weight: 700; color: var(--ink); }
+
+    /* Register card */
+    .card {
+      background: var(--cream-soft);
+      border: 1px solid var(--rule);
+      box-shadow: 6px 6px 0 0 var(--ink);
+      padding: 28px 22px 24px;
+    }
+    @media (min-width: 720px) {
+      .card { padding: 36px 34px 30px; }
+    }
+    .card-eyebrow {
+      font-size: 11px; font-weight: 700;
+      letter-spacing: 0.16em; text-transform: uppercase;
+      color: var(--ink-mute);
+      margin: 0 0 14px;
+    }
+    .card-eyebrow span { color: var(--red); }
+    .card h2 {
+      font-weight: 600;
+      font-size: clamp(1.3rem, 3.6vw, 1.6rem);
+      line-height: 1.2;
+      margin: 0 0 8px;
+    }
+    .card h2 em { font-style: italic; color: var(--red); }
+    .card-sub {
+      font-size: 0.95rem; color: var(--ink-mute);
+      margin: 0 0 22px;
+    }
+
+    .perks { margin: 0 0 24px; display: grid; gap: 10px; }
+    .perks li {
+      display: flex; gap: 10px; align-items: flex-start;
+      font-size: 0.95rem; color: var(--ink-soft);
+    }
+    .perks .check { color: var(--red); font-weight: 800; flex: none; }
+
+    /* WebinarJam Embed-Bereich */
+    #webinarjam-embed { margin: 0 0 18px; }
+    #webinarjam-embed .wj-placeholder {
+      border: 1.5px dashed var(--rule);
+      padding: 26px 18px;
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--ink-mute);
+      letter-spacing: 0.04em;
+    }
+    /* WebinarJam-Button im Seiten-Stil, falls der Embed einen Button rendert */
+    #webinarjam-embed button,
+    #webinarjam-embed .wj-embed-button,
+    #webinarjam-embed a[class*="button"] {
+      display: inline-flex !important; align-items: center; justify-content: center;
+      width: 100%;
+      padding: 16px 22px !important;
+      background: var(--red) !important;
+      color: #fff !important;
+      border: none !important;
+      border-radius: 2px !important;
+      font-family: var(--sans) !important;
+      font-size: 13px !important;
+      font-weight: 700 !important;
+      letter-spacing: 0.12em !important;
+      text-transform: uppercase !important;
+      text-decoration: none !important;
+      cursor: pointer;
+      box-shadow: 4px 4px 0 0 var(--ink);
+      transition: transform 0.12s ease;
+    }
+    #webinarjam-embed button:active { transform: translateY(1px); }
+
+    .reassure {
+      font-size: 11px; letter-spacing: 0.05em;
+      color: var(--ink-mute);
+      margin: 0; text-align: center;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: auto;
+      padding-top: 48px;
+      display: flex; flex-wrap: wrap; gap: 8px 20px;
+      justify-content: space-between; align-items: center;
+      font-size: 11.5px; letter-spacing: 0.05em;
+      color: var(--ink-mute);
+    }
+    footer nav { display: flex; gap: 18px; }
+    footer a { text-decoration: none; }
+    footer a:hover { color: var(--ink); text-decoration: underline; }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+
+    <span class="logo-mark" aria-hidden="true">DD</span>
+
+    <p class="badge">
+      <span class="badge-dot" aria-hidden="true"></span>
+      Live-Training
+      <span class="badge-tag">kostenfrei</span>
+    </p>
+
+    <h1>
+      Der wahre Grund, warum du <em>emotional abhängig</em> bist –
+      und warum es nicht um <em>ihn</em> geht.
+    </h1>
+
+    <p class="sub">
+      Für Frauen, die alles managen, außer sich selbst.
+      <strong>Live mit Dominique Dreher</strong> · 60 Minuten + offene Q&amp;A.
+    </p>
+
+    <div class="card">
+      <p class="card-eyebrow"><span>//</span> Anmeldung · 30 Sekunden</p>
+      <h2>Sichere dir <em>kostenlos</em> deinen Platz.</h2>
+      <p class="card-sub">Trag dich ein und du bekommst deinen Zugangslink direkt per E-Mail.</p>
+
+      <ul class="perks">
+        <li><span class="check" aria-hidden="true">✓</span><span>Erinnerung + Zugangslink rechtzeitig vor dem Start</span></li>
+        <li><span class="check" aria-hidden="true">✓</span><span>Live dabei sein &amp; direkt Fragen stellen</span></li>
+      </ul>
+
+      <!-- ================================================================
+           WEBINARJAM EMBED-CODE HIER EINFÜGEN
+           WebinarJam → dein Webinar → Registration → "Your own custom page"
+           → Embed-Code (Button oder Form) kopieren und den kompletten
+           <div class="wj-placeholder">…</div> unten damit ersetzen.
+           ================================================================ -->
+      <div id="webinarjam-embed">
+        <div class="wj-placeholder">[ Hier WebinarJam-Embed-Code einfügen ]</div>
+      </div>
+      <!-- ================================================================ -->
+
+      <p class="reassure">Keine Kreditkarte · DSGVO-konform · jederzeit abmeldbar · kein Spam</p>
+    </div>
+
+    <footer>
+      <p>© 2026 Dominique Dreher</p>
+      <nav>
+        <a href="https://training.dominique-dreher.de/impressum.html">Impressum</a>
+        <a href="https://training.dominique-dreher.de/datenschutz.html">Datenschutz</a>
+      </nav>
+    </footer>
+
+  </div>
+</body>
+</html>
